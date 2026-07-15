@@ -20,23 +20,23 @@
         <div class="p-6">
             <div class="space-y-4">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div>
+                    <div class="h-full flex flex-col justify-end">
                         <label class="block text-sm text-gray-500 mb-1">Nama Lengkap</label>
                         <p class="font-medium text-gray-800">{{ $user->name }}</p>
                     </div>
-                    <div>
+                    <div class="h-full flex flex-col justify-end">
                         <label class="block text-sm text-gray-500 mb-1">Email</label>
                         <p class="font-medium text-gray-800">{{ $user->email }}</p>
                     </div>
-                    <div>
+                    <div class="h-full flex flex-col justify-end">
                         <label class="block text-sm text-gray-500 mb-1">NIK</label>
                         <p class="font-medium text-gray-800">{{ $user->nik ?? '-' }}</p>
                     </div>
-                    <div>
+                    <div class="h-full flex flex-col justify-end">
                         <label class="block text-sm text-gray-500 mb-1">Nomor HP</label>
                         <p class="font-medium text-gray-800">{{ $user->no_hp ?? '-' }}</p>
                     </div>
-                    <div class="md:col-span-2">
+                    <div class="md:col-span-2 h-full flex flex-col justify-end">
                         <label class="block text-sm text-gray-500 mb-1">Alamat</label>
                         <p class="font-medium text-gray-800">{{ $user->alamat ?? '-' }}</p>
                     </div>

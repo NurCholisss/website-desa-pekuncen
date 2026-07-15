@@ -114,6 +114,46 @@
     </div>
     
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('input[type="password"]').forEach(function (input) {
+                if (input.dataset.passwordToggleBound === 'true') {
+                    return;
+                }
+
+                input.dataset.passwordToggleBound = 'true';
+                const parent = input.parentElement;
+                const wrapper = parent && parent.classList.contains('relative') ? parent : null;
+                const container = wrapper || document.createElement('div');
+
+                if (!wrapper) {
+                    container.className = 'relative';
+                    input.parentNode.insertBefore(container, input);
+                    container.appendChild(input);
+                }
+
+                if (container.querySelector('.password-toggle-btn')) {
+                    return;
+                }
+
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'password-toggle-btn absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-700';
+                button.setAttribute('aria-label', 'Lihat password');
+                button.innerHTML = '<i class="fa-solid fa-eye"></i>';
+
+                button.addEventListener('click', function (event) {
+                    event.preventDefault();
+                    const isHidden = input.type === 'password';
+                    input.type = isHidden ? 'text' : 'password';
+                    button.innerHTML = isHidden ? '<i class="fa-solid fa-eye-slash"></i>' : '<i class="fa-solid fa-eye"></i>';
+                    button.setAttribute('aria-label', isHidden ? 'Sembunyikan password' : 'Lihat password');
+                });
+
+                container.appendChild(button);
+            });
+        });
+    </script>
     @stack('scripts')
 </body>
 </html>
