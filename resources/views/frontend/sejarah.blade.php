@@ -18,7 +18,6 @@
             <!-- Header -->
             <div class="text-center mb-8">
                 <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-3">Sejarah Desa Pekuncen</h1>
-                <p class="text-gray-600">Mengenal asal-usul dan perjalanan sejarah Desa Pekuncen</p>
                 <div class="w-24 h-1 bg-gradient-to-r from-teal-500 to-blue-500 mx-auto mt-3 rounded-full"></div>
             </div>
 

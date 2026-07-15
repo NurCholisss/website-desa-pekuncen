@@ -28,16 +28,14 @@
                     
                     <div class="p-8">
                         <!-- Peta Sederhana -->
-                        <div class="mb-8 bg-gray-100 rounded-xl overflow-hidden">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126525.64011581113!2d109.123456!3d-7.456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMjcnMjQuNCJTIDEwOcKwMDcnMjAuNyJF!5e0!3m2!1sid!2sid!4v1234567890123!5m2!1sid!2sid" 
-                                width="100%" 
-                                height="300" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy"
-                                class="w-full">
-                            </iframe>
+                        <div class="mb-8 bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-200">
+                            <div class="px-6 py-4 border-b border-gray-100">
+                                <h2 class="text-lg font-semibold text-gray-800">Lokasi Desa Pekuncen</h2>
+                                <p class="text-sm text-gray-500">Balai Desa Pekuncen, Kecamatan Kroya, Kabupaten Cilacap</p>
+                            </div>
+                            <div class="relative w-full" style="padding-top: 56.25%;">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15817.777087871407!2d109.19985443110303!3d-7.6352779210752235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6541b854d6fbcd%3A0x282d8a408e78302c!2sBalai%20Desa%20Pekuncen!5e0!3m2!1sid!2sid!4v1784116877064!5m2!1sid!2sid" class="absolute inset-0 w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            </div>
                         </div>
                         
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -94,39 +92,28 @@
                             </div>
                         </div>
 
-                        <!-- Definisi Geografis -->
-                        <div class="mt-8 bg-teal-50 border border-teal-100 rounded-2xl p-6">
-                            <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
-                                <i class="fas fa-globe text-teal-500 mr-2"></i>
-                                Definisi Geografis
-                            </h2>
-                            <p class="text-gray-700 leading-relaxed">
-                                Kondisi geografis adalah posisi, bentuk, dan karakteristik suatu wilayah di permukaan bumi berdasarkan kenampakan alamnya. Secara umum, geografi mencakup letak (lokasi), topografi (relief daratan), iklim, perairan, serta pengaruhnya terhadap kehidupan, aktivitas ekonomi, dan keanekaragaman flora dan fauna.
-                            </p>
-                        </div>
-
                         <!-- Karakteristik Wilayah -->
                         <div class="mt-8">
                             <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
                                 <i class="fas fa-mountain text-teal-500 mr-2"></i>
-                                Karakteristik Wilayah
+                                Karakteristik Desa Pekuncen
                             </h2>
                             <div class="grid gap-4">
                                 <div class="bg-white shadow-sm rounded-2xl p-5 border border-gray-100">
                                     <h3 class="font-semibold text-gray-800 mb-2">Topografi</h3>
-                                    <p class="text-gray-600 leading-relaxed">Desa Pekuncen memiliki topografi berupa dataran rendah dan area bergelombang ringan. Kondisi tanah cocok untuk persawahan dan permukiman desa.</p>
+                                    <p class="text-gray-600 leading-relaxed">Desa Pekuncen berada pada ketinggian sekitar 11 meter di atas permukaan laut dengan topografi hamparan dataran rendah. Wilayah ini relatif datar dengan kemiringan tanah sekitar 0 hingga 2 persen, sehingga cocok untuk persawahan dan permukiman.</p>
                                 </div>
                                 <div class="bg-white shadow-sm rounded-2xl p-5 border border-gray-100">
                                     <h3 class="font-semibold text-gray-800 mb-2">Iklim</h3>
-                                    <p class="text-gray-600 leading-relaxed">Iklim di Desa Pekuncen bersifat tropis dengan musim hujan dan kemarau yang jelas. Curah hujan mendukung kegiatan pertanian dan pemeliharaan tanaman pangan.</p>
+                                    <p class="text-gray-600 leading-relaxed">Desa Pekuncen beriklim tropis basah (Monsoon Tropika) dengan suhu rata-rata tahunan sekitar 26&ndash;30&deg;C. Kelembapan udara cukup tinggi dan curah hujan signifikan sepanjang tahun, dengan bulan basah lebih dominan dibandingkan bulan kering.</p>
                                 </div>
                                 <div class="bg-white shadow-sm rounded-2xl p-5 border border-gray-100">
                                     <h3 class="font-semibold text-gray-800 mb-2">Perairan</h3>
-                                    <p class="text-gray-600 leading-relaxed">Desa ini dilintasi oleh sungai kecil dan saluran irigasi penting yang mendukung kebutuhan air untuk sawah dan kehidupan sehari-hari.</p>
+                                    <p class="text-gray-600 leading-relaxed">Desa ini dialiri oleh beberapa jaringan sungai dan sistem irigasi teknis serta tadah hujan yang mengairi lahan persawahan. Karena berada di dataran rendah, tata air desa perlu pengelolaan baik untuk mengurangi risiko genangan saat musim hujan.</p>
                                 </div>
                                 <div class="bg-white shadow-sm rounded-2xl p-5 border border-gray-100">
                                     <h3 class="font-semibold text-gray-800 mb-2">Flora dan Fauna</h3>
-                                    <p class="text-gray-600 leading-relaxed">Vegetasi desa didominasi tanaman pertanian, perkebunan, dan pohon pelindung. Lingkungan alami juga mendukung keanekaragaman hayati lokal.</p>
+                                    <p class="text-gray-600 leading-relaxed">Vegetasi Desa Pekuncen didominasi tanaman padi, palawija, kelapa, pisang, dan berbagai jenis bambu. Fauna lokal mencakup burung-burung kecil pemakan serangga atau biji, reptil, ikan air tawar, dan amfibi yang hidup di ekosistem perairan darat dan persawahan.</p>
                                 </div>
                             </div>
                         </div>
@@ -141,7 +128,7 @@
                                 <div>
                                     <div class="flex justify-between text-sm mb-1">
                                         <span>Pemukiman</span>
-                                        <span>15%</span>
+                                        <span>30%</span>
                                     </div>
                                     <div class="w-full bg-gray-200 rounded-full h-2">
                                         <div class="bg-teal-600 h-2 rounded-full" style="width: 15%"></div>
@@ -159,7 +146,7 @@
                                 <div>
                                     <div class="flex justify-between text-sm mb-1">
                                         <span>Perkebunan</span>
-                                        <span>20%</span>
+                                        <span>5%</span>
                                     </div>
                                     <div class="w-full bg-gray-200 rounded-full h-2">
                                         <div class="bg-yellow-600 h-2 rounded-full" style="width: 20%"></div>

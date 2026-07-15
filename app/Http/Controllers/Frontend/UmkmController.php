@@ -20,7 +20,12 @@ class UmkmController extends Controller
     public function show($slug)
     {
         $umkm = Umkm::where('published_at', '<=', now())->where('slug', $slug)->firstOrFail();
+        $umkmTerbaru = Umkm::where('published_at', '<=', now())
+            ->where('id', '!=', $umkm->id)
+            ->latest('published_at')
+            ->take(5)
+            ->get();
 
-        return view('frontend.umkm.show', compact('umkm'));
+        return view('frontend.umkm.show', compact('umkm', 'umkmTerbaru'));
     }
 }

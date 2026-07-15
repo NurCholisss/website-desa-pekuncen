@@ -43,7 +43,7 @@
     </style>
     @stack('styles')
 </head>
-<body class="bg-gray-50">
+<body class="@yield('bodyClass', 'bg-gray-50')">
     <!-- Navbar -->
     @include('partials.frontend.navbar')
     

@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Lupa Password - Desa Pekuncen')
+@section('bodyClass', 'hero-gradient')
 
 @section('content')
     <div class="hero-gradient py-20">

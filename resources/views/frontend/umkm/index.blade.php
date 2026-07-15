@@ -6,6 +6,7 @@
 <div class="container-custom py-20">
     <div class="mb-10 text-center">
         <h1 class="text-4xl font-bold text-gray-900">UMKM Desa</h1>
+        <div class="w-24 h-1 bg-gradient-to-r from-teal-500 to-blue-500 mx-auto mt-4 rounded-full"></div>
     </div>
 
     @if($umkms->count())
@@ -25,6 +26,12 @@
                     <p class="mt-3 text-gray-600 line-clamp-3">{{ $item->deskripsi }}</p>
                     <div class="mt-4 text-sm text-gray-500">
                         <p>{{ $item->alamat ?? 'Alamat belum tersedia' }}</p>
+                    </div>
+                    <div class="mt-6">
+                        <a href="{{ route('umkm.show', $item->slug) }}" class="inline-flex items-center text-teal-600 font-semibold hover:text-teal-700 transition">
+                            Baca Selengkapnya
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
                     </div>
                 </div>
             </a>

@@ -58,7 +58,7 @@
                                 
                                 <a href="{{ route('galeri.show', $item->slug) }}" 
                                    class="inline-flex items-center text-teal-600 font-semibold hover:text-teal-700 transition">
-                                    Lihat Galeri
+                                    Baca Selengkapnya
                                     <i class="fas fa-arrow-right ml-2 text-sm"></i>
                                 </a>
                             </div>

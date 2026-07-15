@@ -8,6 +8,7 @@
         <!-- Header -->
         <div class="text-center mb-8">
             <h1 class="text-3xl font-bold">Dokumen APBDes</h1>
+            <div class="w-24 h-1 bg-gradient-to-r from-teal-500 to-blue-500 mx-auto mt-4 rounded-full"></div>
         </div>
 
         <div class="bg-white rounded-2xl shadow p-6">

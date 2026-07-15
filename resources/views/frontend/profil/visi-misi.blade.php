@@ -17,7 +17,6 @@
             <!-- Header -->
             <div class="text-center mb-12">
                 <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Visi & Misi Desa</h1>
-                <p class="text-gray-600 max-w-2xl mx-auto"> arah pembangunan desa untuk masa depan yang lebih baik</p>
                 <div class="w-24 h-1 bg-gradient-to-r from-teal-500 to-blue-500 mx-auto mt-4 rounded-full"></div>
             </div>
             

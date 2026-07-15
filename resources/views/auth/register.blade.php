@@ -1,9 +1,10 @@
 ﻿@extends('layouts.app')
 
 @section('title', 'Daftar - Desa Pekuncen')
+@section('bodyClass', 'hero-gradient')
 
 @section('content')
-    <div class="bg-gray-50 py-16">
+    <div class="hero-gradient py-20">
         <div class="container-custom mx-auto px-4">
             <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] items-center">
                 <div class="space-y-6">
