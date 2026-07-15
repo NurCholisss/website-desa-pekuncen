@@ -1,0 +1,5 @@
+<footer class="bg-white border-t mt-12">
+    <div class="container mx-auto px-4 py-6 text-center text-sm text-gray-500">
+        <p>&copy; {{ date('Y') }} Sistem Informasi Desa Pekuncen - Layanan Masyarakat Online</p>
+    </div>
+</footer>
