@@ -56,7 +56,6 @@ class PengaduanController extends Controller
             abort(403);
         }
         
-        $pengaduan->load('media');
         return view('warga.pengaduan.show', compact('pengaduan'));
     }
 }

@@ -3,12 +3,15 @@
 namespace Database\Seeders;
 
 use App\Models\PengajuanSurat;
+use App\Models\User;
 use Illuminate\Database\Seeder;
 
 class PengajuanSuratSeeder extends Seeder
 {
     public function run(): void
     {
+        $userId = User::where('nik', '3301061311020002')->value('id') ?? 1;
+
         $pengajuanSurat = [
             [
                 'user_id' => 2,
@@ -68,6 +71,43 @@ class PengajuanSuratSeeder extends Seeder
 
         foreach ($pengajuanSurat as $item) {
             PengajuanSurat::create($item);
+        }
+
+        $pengajuanSuratNurCholis = [
+            [
+                'user_id' => $userId,
+                'jenis_surat_id' => 1,
+                'kode_pengajuan' => 'PS-2026-0007',
+                'status' => 'diproses',
+                'catatan_admin' => 'Sedang diperiksa berkas.',
+                'tanggal_pengajuan' => '2026-07-10',
+                'tanggal_selesai' => null,
+            ],
+            [
+                'user_id' => $userId,
+                'jenis_surat_id' => 2,
+                'kode_pengajuan' => 'PS-2026-0008',
+                'status' => 'pending',
+                'catatan_admin' => 'Menunggu tanda tangan pejabat.',
+                'tanggal_pengajuan' => '2026-07-12',
+                'tanggal_selesai' => null,
+            ],
+            [
+                'user_id' => $userId,
+                'jenis_surat_id' => 3,
+                'kode_pengajuan' => 'PS-2026-0009',
+                'status' => 'selesai',
+                'catatan_admin' => 'Silakan ambil surat di kantor desa.',
+                'tanggal_pengajuan' => '2026-07-05',
+                'tanggal_selesai' => '2026-07-09',
+            ],
+        ];
+
+        foreach ($pengajuanSuratNurCholis as $item) {
+            PengajuanSurat::updateOrCreate(
+                ['kode_pengajuan' => $item['kode_pengajuan']],
+                $item
+            );
         }
     }
 }

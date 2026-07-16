@@ -15,16 +15,11 @@
             <h2 class="text-lg font-semibold">Preview Dokumen APBDes</h2>
             <p class="text-sm text-gray-600">{{ $anggaran->keterangan }}</p>
         </div>
-        <div class="space-x-2">
-            <a href="{{ $downloadUrl }}" class="px-3 py-2 bg-blue-600 text-white rounded">Download Excel</a>
-            <a href="{{ $isAdmin ? route('admin.anggaran.index') : route('anggaran.index') }}" class="px-3 py-2 border rounded">Kembali</a>
-        </div>
     </div>
 
     <div class="space-y-4">
         <div class="flex flex-wrap items-center gap-2">
             <a href="{{ $downloadUrl }}" class="px-3 py-2 bg-blue-600 text-white rounded">Download Excel</a>
-            <a href="{{ $fileUrl }}" target="_blank" rel="noopener noreferrer" class="px-3 py-2 bg-gray-100 text-gray-700 rounded border border-gray-200 hover:bg-gray-200">Buka Excel Asli</a>
             <a href="{{ $isAdmin ? route('admin.anggaran.index') : route('anggaran.index') }}" class="px-3 py-2 border rounded">Kembali</a>
         </div>
         <div id="preview" class="overflow-auto border rounded p-3 bg-white shadow-sm" style="min-height:400px"></div>

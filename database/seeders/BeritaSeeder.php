@@ -35,6 +35,27 @@ class BeritaSeeder extends Seeder
                 'thumbnail' => 'berita-sunday-morning.jpg',
                 'published_at' => now(),
             ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Pemdes Cup Pekuncen 2025: Total Hadiah 22 Juta Rupiah',
+                'konten' => 'Poster ini menampilkan informasi utama Pemdes Cup Pekuncen 2025: total hadiah 22 juta rupiah, sponsor Cahaya Samudra, dan jadwal turnamen 13–28 September 2025. Pertandingan akan digelar di Lapangan Giri Kamandaka, Desa Pekuncen, Kroya, dengan kickoff pukul 16:00 WIB, dan menampilkan kemeriahan olahraga serta dukungan komunitas setempat.',
+                'thumbnail' => 'berita-pemdes-cup-hadiah.jpg',
+                'published_at' => '2025-09-10 08:00:00',
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Jadwal 16 Besar Pemdes Cup Desa Pekuncen 2025',
+                'konten' => 'Bagan pertandingan 16 besar Pemdes Cup Desa Pekuncen 2025 memperlihatkan fase awal turnamen dari 13 hingga 20 September, dengan babak selanjutnya pada 21, 22, 23, 24, 25, 26, dan final tanggal 28 September. Turnamen akan dibuka pukul 13:00 WIB dengan hiburan barongsai Singa Timur Purwokerto dan lokasi pertandingan di Lapangan Giri Kamandaka.',
+                'thumbnail' => 'berita-pemdes-cup-jadwal.jpg',
+                'published_at' => '2025-09-12 09:00:00',
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Tunas Timur Juara Pemdes Cup 2025 Pekuncen',
+                'konten' => 'Kompilasi foto tim Tunas Timur merayakan kemenangan mereka di Pemdes Cup 2025 Pekuncen. Gambar menampilkan para pemain, pelatih, dan suporter bersama piala juara, memperlihatkan atmosfer kebanggaan dan prestasi setelah turnamen yang sukses dan penuh semangat antar klub lokal.',
+                'thumbnail' => 'berita-pemdes-cup-champions.jpg',
+                'published_at' => '2025-09-29 10:00:00',
+            ],
         ];
 
         foreach ($berita as $item) {

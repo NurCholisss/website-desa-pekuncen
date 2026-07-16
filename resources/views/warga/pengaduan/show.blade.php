@@ -37,15 +37,16 @@
                 <h3 class="text-sm font-semibold text-gray-700 mb-2">Bukti Pendukung</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     @foreach($pengaduan->media as $m)
-                        @if(\Illuminate\Support\Str::startsWith($m->mime, 'image'))
-                            <img src="{{ Storage::url($m->path_file) }}" alt="{{ $m->nama_file }}" class="w-full rounded-lg object-contain" />
-                        @elseif(\Illuminate\Support\Str::startsWith($m->mime, 'video'))
+                        @php($mime = $m->mime ?? '')
+                        @if($mime && \Illuminate\Support\Str::startsWith($mime, 'image'))
+                            <img src="{{ Storage::url($m->path_file ?? '') }}" alt="{{ $m->nama_file ?? 'File' }}" class="w-full rounded-lg object-contain" />
+                        @elseif($mime && \Illuminate\Support\Str::startsWith($mime, 'video'))
                             <video controls class="w-full rounded-lg">
-                                <source src="{{ Storage::url($m->path_file) }}" type="{{ $m->mime }}">
+                                <source src="{{ Storage::url($m->path_file ?? '') }}" type="{{ $mime }}">
                                 Your browser does not support the video tag.
                             </video>
                         @else
-                            <a href="{{ Storage::url($m->path_file) }}" target="_blank" class="text-teal-600">Download: {{ $m->nama_file }}</a>
+                            <a href="{{ Storage::url($m->path_file ?? '') }}" target="_blank" class="text-teal-600">Download: {{ $m->nama_file ?? 'File' }}</a>
                         @endif
                     @endforeach
                 </div>

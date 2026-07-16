@@ -3,12 +3,15 @@
 namespace Database\Seeders;
 
 use App\Models\Pengaduan;
+use App\Models\User;
 use Illuminate\Database\Seeder;
 
 class PengaduanSeeder extends Seeder
 {
     public function run(): void
     {
+        $userId = User::where('nik', '3301061311020002')->value('id') ?? 1;
+
         $pengaduan = [
             [
                 'user_id' => 2,
@@ -56,6 +59,37 @@ class PengaduanSeeder extends Seeder
 
         foreach ($pengaduan as $item) {
             Pengaduan::create($item);
+        }
+
+        $pengaduanNurCholis = [
+            [
+                'user_id' => $userId,
+                'judul' => 'Permintaan Pembangunan MCK Umum',
+                'isi' => 'Kami membutuhkan pembangunan MCK umum di RT 05 RW 05 karena fasilitas yang ada sudah tidak layak. Hal ini penting untuk menjaga kebersihan dan kesehatan warga.',
+                'status' => 'diproses',
+                'balasan_admin' => 'Terima kasih atas laporannya. Kami akan mengajukan anggaran dan melakukan survei lokasi secepatnya.',
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Listrik Padam Sering di Malam Hari',
+                'isi' => 'Listrik di lingkungan RT 05 RW 05 sering padam pada malam hari sehingga mengganggu aktivitas keluarga dan keamanan.',
+                'status' => 'diproses',
+                'balasan_admin' => 'Tim listrik desa akan meninjau kondisi jaringan dan segera melakukan perbaikan.',
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Permintaan Perbaikan Jalan Setapak Menuju Posyandu',
+                'isi' => 'Jalan setapak menuju posyandu di lingkungan kami rusak dan licin saat hujan. Mohon dilakukan perbaikan demi keamanan ibu dan anak.',
+                'status' => 'dikirim',
+                'balasan_admin' => null,
+            ],
+        ];
+
+        foreach ($pengaduanNurCholis as $item) {
+            Pengaduan::updateOrCreate(
+                ['user_id' => $item['user_id'], 'judul' => $item['judul']],
+                $item
+            );
         }
     }
 }

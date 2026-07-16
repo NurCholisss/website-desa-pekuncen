@@ -9,7 +9,6 @@
         <div class="flex items-center justify-between mb-6">
             <div>
                 <h3 class="text-lg font-semibold text-gray-900">Daftar Akun</h3>
-                <p class="text-sm text-gray-500">Kelola akun admin dan warga.</p>
             </div>
             <a href="{{ route('admin.users.create') }}" class="inline-flex items-center rounded-lg bg-teal-600 px-4 py-2 text-white hover:bg-teal-700 transition">
                 <i class="fas fa-plus mr-2"></i> Buat Akun Baru

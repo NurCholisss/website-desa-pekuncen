@@ -16,7 +16,7 @@ class PengaduanController extends Controller
 
     public function show(Pengaduan $pengaduan)
     {
-        $pengaduan->load('user','media');
+        $pengaduan->load('user');
         return view('admin.pengaduan.show', compact('pengaduan'));
     }
 

@@ -35,6 +35,27 @@ class GaleriSeeder extends Seeder
                 'thumbnail' => 'galeri-gotong-royong.jpg',
                 'published_at' => now(),
             ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Pelantikan dan Pengambilan Sumpah/Janji Perangkat Desa Pekuncen',
+                'deskripsi' => 'Pengambilan sumpah/janji perangkat Desa Pekuncen Kecamatan Kroya Kabupaten Cilacap di tahun 2025. Foto ini menampilkan jajaran perangkat desa bersama bupati/wakil di latar belakang, menandai komitmen pelayanan dan pemerintahan desa.',
+                'thumbnail' => 'galeri-pelantikan-perangkat-desa.jpg',
+                'published_at' => now(),
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Rapat Pengurus PKK Desa Pekuncen',
+                'deskripsi' => 'Rapat pengurus PKK Desa Pekuncen di Aula Desa Pekuncen, membahas program kerja dan pemberdayaan keluarga. Hadir para pengurus dengan dekorasi papan informasi APB Desa dan realisasi kegiatan desa di latar belakang.',
+                'thumbnail' => 'galeri-rapat-pkk.jpg',
+                'published_at' => now(),
+            ],
+            [
+                'user_id' => $userId,
+                'judul' => 'Pelatihan PMT dan Edukasi Keluarga Baduta Stunting',
+                'deskripsi' => 'Pelatihan penyediaan makanan tambahan (PMT), pendampingan, dan edukasi keluarga baduta terkait pencegahan stunting. Foto ini menampilkan peserta pelatihan bersama banner informasi kegiatan di ruang pertemuan desa.',
+                'thumbnail' => 'galeri-pelatihan-pmt-baduta.jpg',
+                'published_at' => now(),
+            ],
         ];
 
         foreach ($galeri as $item) {

@@ -82,5 +82,15 @@ class UserSeeder extends Seeder
             'no_hp' => '082589012345',
             'alamat' => 'RT 06 RW 05, Desa Pekuncen',
         ]);
+
+        User::create([
+            'name' => 'Nur Cholis Romadhon',
+            'email' => 'cholis@gmail.com',
+            'password' => Hash::make('11223344'),
+            'role' => 'warga',
+            'nik' => '3301061311020002',
+            'no_hp' => '0882003101151',
+            'alamat' => 'RT 05 RW 05, Kepungla Pekuncen, Kroya',
+        ]);
     }
 }

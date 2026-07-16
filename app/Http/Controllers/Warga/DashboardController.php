@@ -21,9 +21,14 @@ class DashboardController extends Controller
             ->latest()
             ->take(5)
             ->get();
+
+        $pengaduanTerbaru = Pengaduan::where('user_id', auth()->id())
+            ->latest()
+            ->take(5)
+            ->get();
         
         return view('warga.dashboard', compact(
-            'totalPengajuan', 'pengajuanPending', 'totalPengaduan', 'pengajuanTerbaru'
+            'totalPengajuan', 'pengajuanPending', 'totalPengaduan', 'pengajuanTerbaru', 'pengaduanTerbaru'
         ));
     }
 

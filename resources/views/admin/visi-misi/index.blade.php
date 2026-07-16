@@ -7,7 +7,6 @@
         <div class="bg-white rounded-3xl shadow-lg p-6 md:p-8">
             <div class="mb-6">
                 <h1 class="text-3xl font-bold text-gray-900">Edit Visi & Misi Desa</h1>
-                <p class="text-gray-500 mt-2">Perbarui teks visi dan misi yang tampil di halaman publik tanpa menyentuh kode.</p>
             </div>
 
             @if(session('success'))

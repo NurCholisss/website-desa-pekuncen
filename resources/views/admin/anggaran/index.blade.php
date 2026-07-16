@@ -8,7 +8,6 @@
         <div class="p-6 border-b flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>
                 <h3 class="font-semibold text-gray-800">Daftar Dokumen APBDes</h3>
-                <p class="text-sm text-gray-500">Daftar file Excel APBDes yang sudah diunggah admin.</p>
             </div>
             <a href="{{ route('admin.anggaran.create') }}" class="inline-flex items-center justify-center px-4 py-2 bg-teal-600 text-white rounded-lg hover:bg-teal-700 transition">
                 <i class="fas fa-plus mr-2"></i> Tambah File
