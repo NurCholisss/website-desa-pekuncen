@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 @section('title', 'Galeri Program - Admin Panel')
-@section('header-title', 'Kelola Galeri Program')
+@section('header-title', 'Kelola Galeri')
 
 @section('content')
 <div class="bg-white rounded-xl shadow-sm">

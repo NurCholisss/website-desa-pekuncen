@@ -32,7 +32,7 @@
         
         <a href="{{ route('admin.galeri.index') }}" class="flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.galeri.*') ? 'bg-teal-600' : 'hover:bg-gray-800' }} transition" @click="mobileSidebarOpen = false">
             <i class="fas fa-images w-5"></i>
-            <span>Galeri Program</span>
+            <span>Galeri</span>
         </a>
         <a href="{{ route('admin.umkm.index') }}" class="flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.umkm.*') ? 'bg-teal-600' : 'hover:bg-gray-800' }} transition" @click="mobileSidebarOpen = false">
             <i class="fas fa-list w-5"></i>
@@ -131,7 +131,7 @@
         
         <a href="{{ route('admin.galeri.index') }}" class="flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.galeri.*') ? 'bg-teal-600' : 'hover:bg-gray-800' }} transition">
             <i class="fas fa-images w-5"></i>
-            <span>Galeri Program</span>
+            <span>Galeri</span>
         </a>
         <a href="{{ route('admin.umkm.index') }}" class="flex items-center space-x-3 px-4 py-3 rounded-lg {{ request()->routeIs('admin.umkm.*') ? 'bg-teal-600' : 'hover:bg-gray-800' }} transition">
             <i class="fas fa-list w-5"></i>

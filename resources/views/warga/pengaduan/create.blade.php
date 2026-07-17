@@ -28,16 +28,6 @@
                               placeholder="Jelaskan secara detail tentang pengaduan Anda..." required>{{ old('isi') }}</textarea>
                     @error('isi') <p class="text-red-500 text-xs mt-1">{{ $message }}</p> @enderror
                 </div>
-                
-                <div class="bg-blue-50 rounded-lg p-4">
-                    <div class="flex items-start space-x-3">
-                        <i class="fas fa-info-circle text-blue-600 mt-0.5"></i>
-                        <div class="text-sm text-blue-800">
-                            <p class="font-semibold">Informasi:</p>
-                            <p>Pengaduan Anda akan segera diproses oleh perangkat desa. Harap isi dengan data yang benar dan lengkap.</p>
-                        </div>
-                    </div>
-                </div>
 
                 <div>
                     <label class="block text-sm font-medium text-gray-700 mb-1">Bukti (Foto/Video) <span class="text-xs text-gray-500">(max 5 file)</span></label>
